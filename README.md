@@ -13,7 +13,6 @@ Practice project for the Git and GitHub workflow: local repository, branching, r
 - `git branch`, `git switch -c`, `git switch`, `git merge`
 - `git remote add origin`, `git push -u origin <branch>`, `git pull origin main`
 
--Screenshots
 See the `screenshots/` folder: git log, git branch, a successful push, and the merged pull request.
 ## What I learned
 
