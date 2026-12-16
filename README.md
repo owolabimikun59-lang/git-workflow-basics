@@ -15,3 +15,6 @@ Practice project for the Git and GitHub workflow: local repository, branching, r
 
 -Screenshots
 See the `screenshots/` folder: git log, git branch, a successful push, and the merged pull request.
+## What I learned
+
+Branches let me work without touching main, a remote is a copy of the repo on GitHub, and a pull request lets changes be reviewed before they are merged. I also resolved a merge conflict in docs/notes.md by keeping the text from both sides.
