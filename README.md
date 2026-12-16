@@ -1,14 +1,14 @@
-- Git Workflow and Basic Commands
+# Git Workflow and Basic Commands
 
 Practice project for the Git and GitHub workflow: local repository, branching, remotes, and pull requests.
 
 ## The Process
-1. I Created a local repository with `git init` and made the first commit.
-2. I Created `feature/add-notes`, added `docs/notes.md`, committed, and merged it into `main`.
-3. I Created a GitHub repository, added it as the remote, and pushed my branches.
-4. I Created `feature/git-commands`, pushed it, opened a pull request on GitHub, and merged it.
+1. I created a local repository with `git init` and made the first commit.
+2. I created `feature/add-notes`, added `docs/notes.md`, committed, and merged it into `main`.
+3. I created a GitHub repository, added it as the remote, and pushed my branches.
+4. I created `feature/git-commands`, pushed it, opened a pull request on GitHub, and merged it.
 
-- Git commands used
+## Git commands used
 - `git init`, `git add`, `git commit`, `git log --oneline --graph`
 - `git branch`, `git switch -c`, `git switch`, `git merge`
 - `git remote add origin`, `git push -u origin <branch>`, `git pull origin main`
